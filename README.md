@@ -1,11 +1,11 @@
 # Studyscope
 
-A native productivity application designed to help students manage focus sessions using a custom interval timer.
+A native productivity application designed to help students study content and material through personalized learning in the form of tailored learning patterns
 
 ## Features
-- Minimalist Focus Timer (Pomodoro style)
-- Real-time countdown logic
-- Clean, distraction-free UI
+- Auditory, STEM visual, and verbal formats
+- Real-time quick explanations
+- Clean, distraction-free UI made for students
 
 ## Local Development
 
